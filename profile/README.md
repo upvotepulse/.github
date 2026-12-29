@@ -15,6 +15,7 @@ Independent read-only Reddit public data and monitoring API (`upvotepulse.com`),
 - **Migration Guide (2026–2027 Cutoff)**: [https://upvotepulse.com/guides/reddit-rss-shutdown-2026/](https://upvotepulse.com/guides/reddit-rss-shutdown-2026/)
 - **Machine-Readable Index**: [`/llms.txt`](https://upvotepulse.com/llms.txt)
 - **Public Docs & Specs Repository**: [github.com/upvotepulse/docs](https://github.com/upvotepulse/docs)
+- **RSS & Data API Migration Examples**: [github.com/upvotepulse/reddit-rss-migration-examples](https://github.com/upvotepulse/reddit-rss-migration-examples)
 
 ## Scope
 
